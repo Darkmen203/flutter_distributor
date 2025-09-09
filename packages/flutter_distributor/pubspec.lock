@@ -191,7 +191,7 @@ packages:
       path: "packages/flutter_app_packager"
       ref: HEAD
       resolved-ref: c3c7a91a9c9050ea4618e76e7f378a22694af4b3
-      url: "https://github.com/hiddify/flutter_distributor"
+      url: "https://github.com/Darkmen203/flutter_distributor"
     source: git
     version: "0.3.8"
   flutter_app_publisher:
